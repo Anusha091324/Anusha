@@ -151,8 +151,8 @@ Tools: Python
 
 ### Visualization & BI
 ![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?style=flat-square&logo=power-bi&logoColor=black)
+![Tableau](https://img.shields.io/badge/-Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
 ![Excel](https://img.shields.io/badge/-Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white)
-
 
 ### Databases
 ![MySQL](https://img.shields.io/badge/-MySQL-005C84?style=flat-square&logo=mysql&logoColor=white)
@@ -160,8 +160,7 @@ Tools: Python
 ### Tools & Platforms
 ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/-Jupyter-FA0F00?style=flat-square&logo=jupyter&logoColor=white)
-
-
+![Google Colab](https://img.shields.io/badge/-Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
 
 ---
 
@@ -169,7 +168,10 @@ Tools: Python
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anusha-k0909/)
 
-[![Resume](https://img.shields.io/badge/Resume-PDF-red?style=flat-square&logo=adobeacrobatreader&logoColor=white)](https://drive.google.com/file/d/1hmowCNKxIFKAJvbxhjXfK0SfB1TzuqCL/view?usp=sharing)
+---
+## Resume
+
+[![Resume](https://img.shields.io/badge/Resume-PDF-red?style=flat-square&logo=adobeacrobatreader&logoColor=white)](https://drive.google.com/file/d/1o8mlcUwxqrfV1TC6TQpoiVvu71KZeqUt/view?usp=sharing)
 
 
 ---
