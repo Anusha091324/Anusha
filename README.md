@@ -1,15 +1,32 @@
 # Hi, I'm Anusha.K👋
 
-Aspiring Data Analyst | Python | SQL | Power BI | Excel | MySQL  
-Delhi, India | Open to full-time Data Analyst opportunities  
+Aspiring Data Analyst | Python | SQL | Power BI | Excel | MySQL | Open to full-time Data Analyst opportunities  
 
 ---
 
 ## About Me
 
-I am a Data Analyst with hands-on experience in Python, SQL, Excel, and Power BI.  
-I enjoy working on real-world datasets, performing data cleaning, exploratory analysis, and creating dashboards that help in business decision-making.
+Hello! I'm Anusha K., an aspiring Data Analyst passionate about transforming raw data into meaningful insights and supporting data-driven decision-making.
 
+I have 5 years of professional experience at Samsung R&D, where I developed strong analytical thinking, problem-solving, attention to detail, and technical skills.
+
+I am building my expertise in Data Analytics through hands-on projects and continuous learning. My technical skills include:
+
+Python: Pandas, NumPy, Matplotlib
+
+SQL: MySQL, Joins, Subqueries, Aggregate Functions
+
+Excel: Data Cleaning, Pivot Tables, Advanced Formulas
+
+Power BI: Interactive Dashboards, Data Visualization, DAX
+
+Analytics: Exploratory Data Analysis (EDA), Data Cleaning, Reporting
+
+I have completed hands-on projects involving Amazon Prime content analysis and Airbnb data visualization, where I explored datasets, identified trends, and developed meaningful insights.
+
+I am continuously improving my analytical and technical abilities and looking for opportunities as a Data Analyst, BI Analyst, or Reporting Analyst.
+
+My goal: To turn data into actionable insights that help businesses make better decisions.
 ---
 
 ## Experience
